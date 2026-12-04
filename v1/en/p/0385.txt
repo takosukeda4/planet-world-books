@@ -3629,5 +3629,4 @@ And Robin shall restore amends. Exit.
 A Midsummer Night’s Dream
 William Shakespeare / first published 1600
 
-Text: Standard Ebooks (CC0 1.0)
-Standard Ebooks, a project of volunteers, edits public-domain texts: standardebooks.org
+Text: Standard Ebooks (standardebooks.org)

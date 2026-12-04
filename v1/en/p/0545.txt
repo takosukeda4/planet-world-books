@@ -5112,4 +5112,4 @@ Aeneis
 Publius Vergilius Maro / first published -19
 Language: Latin
 
-Text: public domain
+Text: digitized public edition

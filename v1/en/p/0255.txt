@@ -1843,5 +1843,4 @@ Trieste, 1914.
 A Portrait of the Artist as a Young Man
 James Joyce / first published 1918
 
-Text: Standard Ebooks (CC0 1.0)
-Standard Ebooks, a project of volunteers, edits public-domain texts: standardebooks.org
+Text: Standard Ebooks (standardebooks.org)

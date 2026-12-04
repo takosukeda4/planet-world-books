@@ -9,7 +9,7 @@ VRChat のワールド「Just プラネタリウム」の書庫で読む、世�
 
 ## Licenses in short
 - Texts marked "public domain" below are in the public domain.
-- Texts from Wikisource are licensed CC BY-SA 4.0. They are shown with "Text: Wikisource (CC BY-SA 4.0)" in the book and listed below with the page and the license URL.
+- Texts from Wikisource are licensed CC BY-SA 4.0. In the book only the source name is shown ("Text: Wikisource (fr.wikisource.org)"); the license is listed here.
 - The Quran text is from Tanzil Project (https://tanzil.net), CC BY 3.0, unchanged.
 - The page images of the books taken from the Perseus Digital Library (CC BY-SA 4.0) are an adaptation (typeset pages) and are shared under the same license, CC BY-SA 4.0.
 - CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/ ; CC BY 3.0: https://creativecommons.org/licenses/by/3.0/ ; CC0 1.0: https://creativecommons.org/publicdomain/zero/1.0/
@@ -230,3 +230,11 @@ Text from Standard Ebooks (https://standardebooks.org), public domain. Each titl
 
 ## Not stated
 Licenses that are not written in the source files are not guessed here. The license of the formatting work by Standard Ebooks itself is not recorded in this repository (the underlying texts are public domain).
+
+## 本ごとのライセンス（2026-12-04。本の中の奥付には出所の名前だけを書き、ライセンスの表記はここに置きます）
+- 洋書 120 冊（id 800001〜、pack 0000〜0464）: 本文は Standard Ebooks さん（standardebooks.org）の版。Standard Ebooks さんは本文と編集を CC0 1.0 で公開しています（https://creativecommons.org/publicdomain/zero/1.0/）。
+- 原書（id 810001〜810037、pack 0465〜0608）:
+  - Project Gutenberg さんの本 28 冊: 原典は著作権の保護期間が満了した本（パブリックドメイン）。Project Gutenberg さんの商標の規約に従い、名前・規約・頭と尾の文は外してあります（奥付は「Text: digitized public edition」）。
+  - ウルガタ（810037 ほか）: eBible.org さんの Clementine Vulgate 1598。パブリックドメイン（eBible.org さんの copr.htm の記載）。
+  - パスカル『パンセ』（fr.wikisource.org、Brunschvicg 版）・ロシア語 3 冊（ru.wikisource.org）: ウィキソースさんの本文は CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。表示の求め: 作品名・ウィキソースさんの出典ページ・ライセンスとその URL を示し、改変したこと（ウィキの記号・注を外し、ページに分けた）を示します。この pack も CC BY-SA 4.0 で共有します。
+- 字の扱い: 2026-12-04 から、字体に無い字を ? にせず元の字のまま入れています（ギリシャ文字など）。

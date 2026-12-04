@@ -743,5 +743,4 @@ It is not the purpose of this work to do more than give, in detail, a picture of
 Short Fiction
 Edgar Allan Poe / first published 1837
 
-Text: Standard Ebooks (CC0 1.0)
-Standard Ebooks, a project of volunteers, edits public-domain texts: standardebooks.org
+Text: Standard Ebooks (standardebooks.org)

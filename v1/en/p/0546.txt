@@ -2292,4 +2292,4 @@ Georgica
 Publius Vergilius Maro / first published -29
 Language: Latin
 
-Text: public domain
+Text: digitized public edition

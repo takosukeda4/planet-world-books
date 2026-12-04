@@ -34,19 +34,19 @@ And when he had said that we all went in together, and, in the inn of Washington
 
 Then he went on further: “Without any doubt whatsoever this nectar was brewed in the waxing of the moon and of that barley which Brutus brought hither in the first founding of this land! And the water wherein that barleycorn was brewed was May day dew, the dew upon the grass before sunrise of a May day morning. For it has all the seven qualities of ale, which are:—
 
-? Aleph = Clarity,
+א Aleph = Clarity,
 
-? Beth = Savour,
+ב Beth = Savour,
 
-? Gimel = A lively hue,
+ג Gimel = A lively hue,
 
-? Daleth = Lightness,
+ד Daleth = Lightness,
 
-? He = Profundity,
+ה He = Profundity,
 
-? Vau = Strength retained,
+ו Vau = Strength retained,
 
-and lastly, ? Zayin, which is Perfection and The End.
+and lastly, ז Zayin, which is Perfection and The End.
 
 “It was seeking this ale, I think, that Alexander fought his way to Indus, but perished miserably of the colic in the flower of his age because he did not find it.
 
@@ -1384,5 +1384,4 @@ Finis
 The Four Men
 Hilaire Belloc / first published 1911
 
-Text: Standard Ebooks (CC0 1.0)
-Standard Ebooks, a project of volunteers, edits public-domain texts: standardebooks.org
+Text: Standard Ebooks (standardebooks.org)

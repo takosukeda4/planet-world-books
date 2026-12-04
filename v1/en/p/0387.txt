@@ -4324,5 +4324,4 @@ That is all. That is how it has turned out. It is astonishing how much Eliza sti
 Pygmalion
 George Bernard Shaw / first published 1913
 
-Text: Standard Ebooks (CC0 1.0)
-Standard Ebooks, a project of volunteers, edits public-domain texts: standardebooks.org
+Text: Standard Ebooks (standardebooks.org)

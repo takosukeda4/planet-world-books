@@ -1713,5 +1713,4 @@ Evelina.
 Evelina
 Fanny Burney / first published 1778
 
-Text: Standard Ebooks (CC0 1.0)
-Standard Ebooks, a project of volunteers, edits public-domain texts: standardebooks.org
+Text: Standard Ebooks (standardebooks.org)

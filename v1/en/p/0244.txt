@@ -304,5 +304,4 @@ When we run over libraries, persuaded of these principles, what havoc must we ma
 An Enquiry Concerning Human Understanding
 David Hume / first published 1748
 
-Text: Standard Ebooks (CC0 1.0)
-Standard Ebooks, a project of volunteers, edits public-domain texts: standardebooks.org
+Text: Standard Ebooks (standardebooks.org)
