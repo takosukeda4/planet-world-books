@@ -4,7 +4,7 @@
  "title_ja": "コーラン（アラビア語）",
  "title_en": "The Quran (Tanzil Uthmani text)",
  "author": "رسم المصحف العثماني",
- "author_ja": "ウスマーン版の綴り（Tanzil Project さんの本文）",
+ "author_ja": "ウスマーン版の綴り（Tanzil Projectの本文）",
  "lang": "ar",
  "language_ja": "アラビア語",
  "binding": "right",
@@ -14,8 +14,8 @@
   2048,
   1484
  ],
- "bytes": 49367438,
+ "bytes": 49366648,
  "source": "Tanzil Quran Text (Uthmani, Version 1.1), Tanzil Project, https://tanzil.net",
  "license": "Creative Commons Attribution 3.0 (Tanzil Project). Verbatim; the text is not changed.",
- "colophon": "コーラン（アラビア語の原文）。本文: Tanzil Project さんの Tanzil Quran Text（Uthmani 1.1）、https://tanzil.net 。CC BY 3.0。本文は一字も変えていない（章の名と節の番号を足しただけ）。字体 Amiri Quran（SIL OFL 1.1）。\n# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, Version 1.1)\n#  Copyright (C) 2007-2026 Tanzil Project\n#  License: Creative Commons Attribution 3.0\n#\n#  This copy of the Quran text is carefully produced, highly \n#  verified and continuously monitored by a group of specialists \n#  at Tanzil Project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies \n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This Quran text can be used in any website or application, \n#    provided that its source (Tanzil Project) is clearly indicated, \n#    and a link is made to tanzil.net to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies \n#    of the text, and shall be reproduced appropriately in all files \n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.net/updates/\n#\n#====================================================================\n"
+ "colophon": "コーラン（アラビア語の原文）。本文: Tanzil Projectの Tanzil Quran Text（Uthmani 1.1）、https://tanzil.net。CC BY 3.0。本文は一字も変えていない（章の名と節の番号を足しただけ）。字体 Amiri Quran（SIL OFL 1.1）。\n# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, Version 1.1)\n#  Copyright (C) 2007-2026 Tanzil Project\n#  License: Creative Commons Attribution 3.0\n#\n#  This copy of the Quran text is carefully produced, highly \n#  verified and continuously monitored by a group of specialists \n#  at Tanzil Project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies \n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This Quran text can be used in any website or application, \n#    provided that its source (Tanzil Project) is clearly indicated, \n#    and a link is made to tanzil.net to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies \n#    of the text, and shall be reproduced appropriately in all files \n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.net/updates/\n#\n#====================================================================\n"
 }
