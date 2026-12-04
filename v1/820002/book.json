@@ -1,0 +1,21 @@
+{
+ "id": 820002,
+ "title": "Η ΚΑΙΝΗ ΔΙΑΘΗΚΗ",
+ "title_ja": "新約聖書（ギリシャ語）",
+ "title_en": "The Greek New Testament (Nestle 1904)",
+ "author": "Eberhard Nestle · 1904",
+ "author_ja": "エーバーハルト・ネストレ編（1904 年）",
+ "lang": "grc",
+ "language_ja": "コイネー・ギリシャ語",
+ "binding": "left",
+ "images": 181,
+ "pages": 362,
+ "size": [
+  2048,
+  1484
+ ],
+ "bytes": 63261680,
+ "source": "Nestle 1904 Greek New Testament (British and Foreign Bible Society, 1904). Transcription by Diego Renato dos Santos (declared public domain); word list from biblicalhumanities.org Nestle1904 morph/Nestle1904.csv (CC0).",
+ "license": "Public domain (1904 text; transcription declared public domain; CSV CC0 1.0)",
+ "colophon": "新約聖書（ギリシャ語の原文）。底本: ネストレ編 1904 年版（公有）。電子テキスト: Diego Renato dos Santos さん（公有）・biblicalhumanities.org さんの Nestle1904 morph/Nestle1904.csv（CC0）。字体 EB Garamond（SIL OFL 1.1）。"
+}
