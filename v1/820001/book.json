@@ -1,0 +1,21 @@
+{
+ "id": 820001,
+ "title": "תורה נביאים וכתובים",
+ "title_ja": "旧約聖書（ヘブライ語）",
+ "title_en": "The Hebrew Bible (Westminster Leningrad Codex)",
+ "author": "כתב יד לנינגרד",
+ "author_ja": "レニングラード写本（1008 年頃）",
+ "lang": "he",
+ "language_ja": "ヘブライ語",
+ "binding": "right",
+ "images": 538,
+ "pages": 1076,
+ "size": [
+  2048,
+  1484
+ ],
+ "bytes": 183865423,
+ "source": "Westminster Leningrad Codex (WLC). Word forms taken from the Open Scriptures Hebrew Bible (github.com/openscriptures/morphhb, wlc/*.xml); morphology tags not used.",
+ "license": "Public domain (WLC text). OSHB: \"The text of the WLC remains in the Public Domain\".",
+ "colophon": "旧約聖書（ヘブライ語の原文）。底本: Westminster Leningrad Codex（WLC、公有）。本文は Open Scriptures Hebrew Bible（github.com/openscriptures/morphhb）から語の綴りと母音点だけ（アクセント記号・メテグ・パセク・ケレーの注は外した）。字体 Ezra SIL（SIL OFL 1.1）。"
+}
